@@ -61,6 +61,7 @@ A launch date and a lasting product page are separate benefits. Voting can affec
 - [NxGn Tools](https://www.nxgntools.com/pricing) - Choose Basic Launch for a week on the board. Followed links are reserved for the top three on this plan. ([Website · nofollow](https://www.nxgntools.com/tools/codelens))
 - [PitchWall](https://pitchwall.co/submit) - Select Free Launch for a product page and a day on the homepage. The stated minimum wait is 30 days. ([Website](https://pitchwall.co/product/zentor))
 - [Product Hunt](https://help.producthunt.com/en/articles/479557-how-to-post-a-product) - Use a personal account with posting access. Start with a direct product URL, then add a logo, gallery and maker details. ([Product link guide](https://help.producthunt.com/en/articles/17834537-4-build-your-product-page))
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [Roman Launch](https://romanlaunch.com/submit) - Sign in with Google and submit for review. No badge or return link required. ([Website](https://romanlaunch.com/products/upbiddr))
 - [Smol Launch](https://smollaunch.com/submit) - Import the URL or enter details manually, choose a launch week and submit for review. ([Website](https://smollaunch.com/products/page-to-prompt))
 - [StartupBase](https://startupbase.io/launch) - Use the undated queue. A badge gives priority and a top-three finish affects the link attribute. ([Website · nofollow](https://startupbase.io/products/tripcoral))
